@@ -1,6 +1,6 @@
 # 📡 Rumor Radar
 ### An AI fact-checking prompt for the messages you get on WhatsApp
-**رادار الإشاعات: الصق أي رسالة "عاجل… انشرها" ويفحصها لك بالمصادر**
+[🇸🇦 العربية](README.ar.md) | 🇬🇧 English
 
 ![Prompt Engineering](https://img.shields.io/badge/Prompt-Engineering-blue) ![Fact Check](https://img.shields.io/badge/Fact-Checking-orange) ![Works with](https://img.shields.io/badge/Works%20with-ChatGPT%20%7C%20Claude%20%7C%20Gemini-green)
 
